@@ -1,0 +1,79 @@
+
+/* =================================
+   SHOE PRODUCT CARDS
+================================= */
+
+.shoe-card {
+    -fx-background-color: white;
+    -fx-background-radius: 14px;
+    -fx-border-color: #E5EAF0;
+    -fx-border-radius: 14px;
+    -fx-padding: 16px;
+}
+
+.shoe-image {
+    -fx-background-color: #F1F5F9;
+    -fx-background-radius: 12px;
+    -fx-font-size: 75px;
+    -fx-pref-height: 145px;
+    -fx-min-height: 145px;
+    -fx-max-height: 145px;
+}
+
+.best-match {
+    -fx-background-color: #DDF5EC;
+    -fx-text-fill: #087B57;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 10px;
+    -fx-background-radius: 20px;
+}
+
+.match-label {
+    -fx-background-color: #EAF0F7;
+    -fx-text-fill: #40536B;
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-padding: 6px 10px;
+    -fx-background-radius: 20px;
+}
+
+.shoe-name {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #172B4D;
+}
+
+.shoe-brand {
+    -fx-font-size: 12px;
+    -fx-text-fill: #718096;
+}
+
+.shoe-price {
+    -fx-font-size: 19px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #168C91;
+}
+
+.shoe-score {
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #168C91;
+}
+
+.location-box {
+    -fx-background-color: #F0F7F7;
+    -fx-background-radius: 9px;
+    -fx-padding: 12px;
+}
+
+.location-box .label {
+    -fx-font-size: 12px;
+    -fx-text-fill: #315B60;
+}
+
+.location-box .label:first-child {
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #168C91;
+}
